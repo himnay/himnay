@@ -25,6 +25,9 @@
   <a href="https://skillicons.dev">
     <img src="https://skillicons.dev/icons?i=java,spring,hibernate,go,kafka,rabbitmq,graphql,react,angular,ts,nodejs,postgres,mysql,mongodb,cassandra,dynamodb,elasticsearch,redis,docker,kubernetes,openshift,openstack,nginx,terraform,ansible,aws,gcp,jenkins,githubactions,grafana,prometheus,maven,gradle,git,github,bitbucket,idea,linux,bash&perline=13" alt="Tech stack icons" width="100%"/>
   </a>
+  <a href="https://simpleicons.org">
+    <img src="/icons/tech-stack-extra.svg" alt="HashiCorp Vault, Flyway, Swagger / OpenAPI, JUnit 5, Thymeleaf, H2 Database, JSON Web Tokens, HTML5, CSS" width="100%"/>
+  </a>
 </p>
 
 **Platform & tooling**
@@ -39,6 +42,16 @@
 ![OpenTelemetry](https://img.shields.io/badge/OpenTelemetry-425CC7?style=flat&logo=opentelemetry&logoColor=white)
 ![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat&logo=helm&logoColor=white)
 ![Testcontainers](https://img.shields.io/badge/Testcontainers-291A3F?style=flat)
+![Spring Cloud](https://img.shields.io/badge/Spring_Cloud-6DB33F?style=flat&logo=spring&logoColor=white)
+![Project Reactor](https://img.shields.io/badge/Project_Reactor-3C8B8B?style=flat)
+![Resilience4j](https://img.shields.io/badge/Resilience4j-2E86C1?style=flat)
+![Micrometer](https://img.shields.io/badge/Micrometer-1A80B6?style=flat)
+![Zipkin](https://img.shields.io/badge/Zipkin-D9531E?style=flat)
+![WireMock](https://img.shields.io/badge/WireMock-4D96D2?style=flat)
+![Mockito](https://img.shields.io/badge/Mockito-6B8E23?style=flat)
+![Lombok](https://img.shields.io/badge/Lombok-BC2A2E?style=flat)
+![ShedLock](https://img.shields.io/badge/ShedLock-5B5B5B?style=flat)
+![PIT](https://img.shields.io/badge/PIT_Mutation_Testing-8B5A2B?style=flat)
 
 **AI / LLM**
 
